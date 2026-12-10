@@ -6,7 +6,7 @@ FridgeFlow is a web app for the AWS Amplify Your Ideas hackathon, in the **Daily
 
 Instead of asking "what recipe do I want?", FridgeFlow asks "what do I already have?" It recommends recipes that use your most urgent ingredients first, adds missing ingredients to a shopping list, and shows how much food and money you save when you cook.
 
-- **Live app:** [public Amplify URL — to be added after deployment]
+- **Live app:** https://fridgeflow.amplify.app
 - **Category:** Daily Life Enhancement — `#daily-life-enhancement`
 - **Hackathon:** AWS Amplify Your Ideas (submission deadline: 2027-01-15 23:59 PT)
 
