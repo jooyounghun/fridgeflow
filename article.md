@@ -35,6 +35,14 @@ The flow has four steps:
 
 You can also search recipes, filter by cooking time — for example, recipes under 15 minutes — and quickly add common ingredients. The point is not to show a large catalogue. It is to show the right recipe first.
 
+## How it was built
+
+FridgeFlow was built with the AWS Agent Toolkit and the AWS Amplify skill, and deployed on AWS Amplify.
+
+I installed the AWS Agent Toolkit and added the Amplify skill (aws-amplify, version 3) from the official Agent Toolkit repository, then used the skill's Amplify Gen 3 workflow to build and deploy the app. The skill guided the deployment: `aws amplifygen3 create --name fridgeflow` created the app with preview and production environments, and `aws amplifygen3 deploy --prebuilt public` deployed the static site. The production deployment succeeded and the app is live at https://fridgeflow.amplify.app.
+
+AWS Amplify Hosting is the only AWS service the app uses: it serves the static site at a public URL. There is no backend service, database, or API — the demo data is built into the app, which is why the app needs no server and stays reliable during judging. The repository documents the skill installation and the deployment log in `skill-proof.md`, and the GitHub repository holds the code and README.
+
 ## The aha moment
 
 The aha moment came while testing the "Mark as cooked" action. Before that, FridgeFlow was mainly a recipe search page. It was useful, but it did not feel different from a recipe site.

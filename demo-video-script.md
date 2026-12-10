@@ -104,11 +104,12 @@
 **On screen:** Return to the home screen. Show the updated fridge, the recommended recipes, and the savings statistics together in one clean view.
 
 **Narration:**
-> "FridgeFlow doesn't change how you eat. It changes one small decision — what to cook tonight. Start with what's expiring, save money, and waste less food. That's FridgeFlow."
+> "FridgeFlow doesn't change how you eat. It changes one small decision — what to cook tonight. Start with what's expiring, save money, and waste less food. That's FridgeFlow. I built it with the AWS Amplify skill in the AWS Agent Toolkit."
 
 **Subtitles / on-screen text:**
 > FridgeFlow — Turn what's expiring into tonight's dinner.
 > Daily Life Enhancement · Built with AWS Amplify
+> Built with the AWS Amplify skill in the AWS Agent Toolkit
 
 ---
 
@@ -119,5 +120,7 @@
 - [ ] The live public URL is visible at least once.
 - [ ] The "Mark as cooked" result (fridge count and savings) is shown, not just described.
 - [ ] English voiceover and English subtitles match the on-screen numbers.
+- [ ] Verbal disclosure of AWS AI tool use included in the closing narration ("I built it with the AWS Amplify skill in the AWS Agent Toolkit"), with matching subtitle.
 - [ ] No personal account details, passwords, or private data appear on screen.
-- [ ] Export in a format accepted by Builder Center (to be confirmed on the submission page).
+- [ ] Video is uploaded to YouTube, Vimeo, Facebook Video, or Youku and set to publicly visible; the video description starts with #AWSAmplifyCompetition. The submission uses the video link, not a file upload (confirmed on Builder Center 2026-12-10).
+- [ ] Total video stays under 3:00 after the disclosure line is added (v1 was exactly 2:50; target under 2:57).
